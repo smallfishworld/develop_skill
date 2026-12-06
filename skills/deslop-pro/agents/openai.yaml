@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deslop Pro"
+  short_description: "Clean AI code while preserving behavior and project style"
+  default_prompt: "Use Deslop Pro to clean up the current code changes without changing behavior."
